@@ -39,7 +39,7 @@ async def close_mongo_connection():
 
 async def create_indexes():
     """Create database indexes for optimal performance."""
-    if not database.database:
+    if database.database is None:
         return
     
     # User indexes
