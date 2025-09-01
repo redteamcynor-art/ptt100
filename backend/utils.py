@@ -1,7 +1,7 @@
 from typing import Dict, List, Any, Optional
 from datetime import datetime, timedelta
 from motor.motor_asyncio import AsyncIOMotorDatabase
-from .models import PaginatedResponse, StatusAnalytics, ClientAnalytics
+from models import PaginatedResponse, StatusAnalytics, ClientAnalytics
 import math
 
 async def paginate_query(
