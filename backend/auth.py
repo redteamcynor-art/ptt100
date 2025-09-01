@@ -5,8 +5,8 @@ from passlib.context import CryptContext
 from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from motor.motor_asyncio import AsyncIOMotorDatabase
-from .database import get_database
-from .models import UserResponse, TokenData
+from database import get_database
+from models import UserResponse, TokenData
 import os
 
 # Security configuration
