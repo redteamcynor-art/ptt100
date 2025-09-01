@@ -8,6 +8,12 @@ import os
 import logging
 import uuid
 from contextlib import asynccontextmanager
+from pathlib import Path
+from dotenv import load_dotenv
+
+# Load environment variables
+ROOT_DIR = Path(__file__).parent
+load_dotenv(ROOT_DIR / '.env')
 
 # Import our modules
 from database import connect_to_mongo, close_mongo_connection, get_database
