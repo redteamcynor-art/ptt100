@@ -10,23 +10,23 @@ import uuid
 from contextlib import asynccontextmanager
 
 # Import our modules
-from .database import connect_to_mongo, close_mongo_connection, get_database
-from .models import (
+from database import connect_to_mongo, close_mongo_connection, get_database
+from models import (
     StatusCheck, StatusCheckCreate, StatusCheckUpdate, StatusCheckResponse,
     UserCreate, UserResponse, UserLogin, Token,
     StatusAnalytics, ClientAnalytics, PaginatedResponse,
     StatusCheckFilter, PaginationParams, BulkStatusUpdate, BulkOperationResult,
     StatusType, Priority
 )
-from .auth import (
+from auth import (
     authenticate_user, create_access_token, get_current_active_user,
     get_password_hash, ACCESS_TOKEN_EXPIRE_MINUTES
 )
-from .exceptions import (
+from exceptions import (
     CustomHTTPException, NotFoundError, ConflictError, ValidationError,
     custom_http_exception_handler, general_exception_handler
 )
-from .utils import paginate_query, build_filter_dict, get_status_analytics, get_client_analytics
+from utils import paginate_query, build_filter_dict, get_status_analytics, get_client_analytics
 
 # Configure logging
 logging.basicConfig(
